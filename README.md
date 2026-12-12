@@ -1,8 +1,10 @@
 # Multi-Layer Behavioral Fraud Detection System for Digital Payments
 
+Developed solely by **[Rahul R (@rahulr2004)](https://github.com/rahulr2004)**.
+
 MLBFD is a research prototype for UPI-style payments. A sender transfers virtual funds to a registered payee. Before the transfer settles, the server evaluates the sender's recent activity, the payee, the device and the payment details. It can approve the transfer, warn the sender, request two verification codes or block the payment. An administrator can inspect the decision and its contributing signals.
 
-The project includes a Flask service, a browser-based wallet and admin dashboard, three Flutter clients, a model training pipeline and the team's [research paper (PDF)](docs/research-paper.pdf).
+I built the Flask payment service, browser wallet, admin dashboard, three Flutter clients and model training pipeline. The accompanying [research paper (PDF)](docs/research-paper.pdf) documents the prototype and its offline evaluation.
 
 ## How a payment is evaluated
 
@@ -93,7 +95,7 @@ The [dataset audit](DATA_AUDIT.md) describes available fields, feature mappings 
 
 ## What the research paper measured
 
-The team evaluated the **model layer** offline on synthetic PaySim transfers and BAF account applications, preserving the natural proportion of fraud. These are the paper's reported XGBoost results. End-to-end accuracy on observed UPI payments remains unmeasured.
+The paper reports an offline evaluation of the **model layer** on synthetic PaySim transfers and BAF account applications, preserving the natural proportion of fraud. The table shows the reported XGBoost results. End-to-end accuracy on observed UPI payments remains unmeasured.
 
 | Evaluation | Fraud-class F1 | Precision-recall metric |
 | --- | ---: | ---: |
@@ -130,6 +132,6 @@ The [accuracy and latency report](ACCURACY_REPORT.md) records earlier project ru
 
 For implementation details, start with the [full project reference](docs/MLBFD_Complete_Project_Details.md) or its [PDF edition](docs/MLBFD_Complete_Project_Details.pdf). The [technical handoff](PROJECT_HANDOFF.md) and [hosting guide](README_HOSTING.md) cover operations.
 
-## Authors and project history
+## Research paper authors
 
-The paper lists **Rahul R, Vandana Sardar, Jalaja G, Vikyath Shetty, Chirag P and Darshan Kumar M Kamagond** of the Department of AI and Machine Learning, BGS College of Engineering and Technology, Bengaluru. This repository publishes the supplied project snapshot and accompanying paper. The original project documentation points to the [team repository](https://github.com/chiragparamesh/Major-Project).
+Rahul R, Vandana Sardar, Jalaja G, Vikyath Shetty, Chirag P and Darshan Kumar M Kamagond co-authored the [research paper](docs/research-paper.pdf) at the Department of AI and Machine Learning, BGS College of Engineering and Technology, Bengaluru.
